@@ -1,23 +1,11 @@
-# AquaHaptics
+# Align-to-Scale
 
-This is the repository for the [AquaHaptics website](https://hci-tech-lab.github.io/AquaHaptics/).
+This is the repository for the [Align-to-Scale website](align.hcitech.org).
 
-If you find AquaHaptics useful for your work, please cite:
+If you find Align-to-Scale useful for your work, please cite:
 
 ```
-
-    @ARTICLE{11359085,
-        author={Yang, Soyeong and Yoon, Sang Ho},
-        journal={IEEE Transactions on Visualization and Computer Graphics}, 
-        title={AquaHaptics: Hand-based Multimodal Haptic Interactions for Immersive Virtual Underwater Experience}, 
-        year={2026},
-        volume={},
-        number={},
-        pages={1-17},
-        keywords={Fluids;Haptic interfaces;Hands;Rendering (computer graphics);Drag;Force;Pipelines;Friction;Tactile sensors;Surface resistance;Human-computer interaction;Fluid-haptic Rendering;Human perception;Virtual reality},
-        doi={10.1109/TVCG.2026.3652832}
-        }
-
+(BibTeX details will be added upon publication)
 ```
 
 # Website License
