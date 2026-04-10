@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="SOCIAL MEDIA TITLE TAG" />
+  <meta property="og:description" content="SOCIAL MEDIA DESCRIPTION TAG TAG" />
+  <meta property="og:url" content="URL OF THE WEBSITE" />
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/image/your_banner_image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+
+  <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+  <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Align-to-Scale: Mode Switching Technique for Unimanual 3D Object Manipulation with Gaze-Hand-Object Alignment
+    in Extended Reality</title>
+  <!--link rel="icon" type="image/x-icon" href="static/images/favicon.ico"-->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <style>
+              .scale-hover-effect {
+                display: inline-block;
+              }
+
+              .scale-hover-effect:hover {
+                animation: pulse-scale 0.8s ease-in-out;
+              }
+
+              @keyframes pulse-scale {
+                0% {
+                  transform: scale(1);
+                }
+
+                33% {
+                  transform: scale(1.5);
+                }
+
+                66% {
+                  transform: scale(0.5);
+                }
+
+                100% {
+                  transform: scale(1);
+                }
+              }
+            </style>
+            <h1 class="title is-1 publication-title scale-hover-effect">
+              Align-to-Scale
+            </h1>
+
+
+            <!-- 부제목 -->
+            <h2 class="title is-3 publication-title">
+              Mode Switching Technique for Unimanual 3D Object Manipulation<br />
+              with Gaze-Hand-Object Alignment in Extended Reality
+            </h2>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">
+                <a href="https://sites.google.com/view/minyungkim/home" target="_blank">Min-yung
+                  Kim</a><sup>1</sup>,</span>
+              <span class="author-block">
+                <a href="http://jinwook.me/" target="_blank">Jinwook Kim</a><sup>1</sup>,</span>
+              <span class="author-block">
+                <a href="https://kenpfeuffer.com/" target="_blank">Ken Pfeuffer</a><sup>2</sup>,</span>
+              <span class="author-block">
+                <a href="https://sanghoy.com/" target="_blank">Sang Ho Yoon</a><sup>1</sup>
+              </span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup> KAIST</span> &nbsp;&nbsp;&nbsp;
+              <span class="author-block"><sup>2</sup> Aarhus University</span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">ACM Symposium on Eye Tracking Research & Applications (<a
+                  href="https://etra.acm.org/2026/" target="_blank">ETRA 2026</a>)</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- Arxiv PDF link -->
+                <span class="link-block">
+                  <a href="static/pdfs/paper.pdf" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+
+                <!-- Github link -->
+                <span class="link-block">
+                  <a href="https://github.com/MinKim242/ETRA_Align-to-Scale" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- ArXiv abstract Link -->
+                <span class="link-block">
+                  <a href="https://doi.org/10.1145/3803538" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-globe"></i>
+                    </span>
+                    <span>DOI</span>
+                  </a>
+                </span>
+
+                <!-- Supplementary PDF link -->
+                <span class="link-block">
+                  <a href="static/pdfs/suppl_result.html" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Appendix</span>
+                  </a>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaser image-->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!-- Your image here -->
+        <img src="static/images/Teaser.png" alt="teaser image" />
+        <h2 class="subtitle has-text-centered">We propose a unimanual object manipulation by enabling single-handed
+          scaling with gaze-hand-object alignment-based mode-switching. When the hand, gaze, and virtual object do not
+          align, the translation mode is activated (left). When they are aligned, in line-of-sight (middle), scaling
+          mode is activated (right).</h2>
+      </div>
+    </div>
+  </section>
+  <!-- End teaser image -->
+
+
+  <!-- Paper abstract -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              As extended reality (XR) technologies rapidly become as ubiquitous as today's mobile devices, supporting
+              one-handed interaction becomes essential for XR. However, the prevalent Gaze + Pinch interaction model
+              partially supports unimanual interaction, where users select, move, and rotate objects with one hand, but
+              scaling typically requires both hands. In this work, we leverage the spatial alignment between gaze and
+              hand as a mode switch to enable single-handed pinch-to-scale. We design and evaluate several techniques
+              geared for one-handed scaling and assess their usability in a compound translate-scale task. Our findings
+              show that all proposed methods effectively enable one-handed scaling, but each method offers distinct
+              advantages and trade-offs. To this end, we derive design guidelines to support futuristic 3D interfaces
+              with unimanual interaction. Our work helps make eye-hand 3D interaction in XR more mobile, flexible, and
+              accessible.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End paper abstract -->
+
+  <!-- Teaser video-->
+  <!--section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <video poster="" id="tree" autoplay controls muted loop height="100%"-->
+  <!-- Your video here -->
+  <!--source src="static/videos/banner_video.mp4" type="video/mp4">
+        </video>
+        <h2 class="subtitle has-text-centered">
+          Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat
+          pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus.
+        </h2>
+      </div>
+    </div>
+  </section-->
+  <!-- End teaser video -->
+
+  <!-- Image carousel -->
+  <section class="hero is-small">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3">Core Contributions</h2>
+        <div id="results-carousel" class="carousel results-carousel">
+
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/Interaction.png" alt="Interaction"
+              style="height: 380px; display: block; margin: 0 auto" />
+            <p class="subtitle has-text-centered" style="margin-top: 20px;">
+              Our <strong>design space</strong> of unimanual scaling interactions consists of <strong>gesture type (A),
+                alignment strategy (B),
+                and control parameters (C),</strong>
+              deriving four interactions of PTZ-Area, -Angle, -Span, and Push-Pull-Deth scaling.
+            </p>
+          </div>
+
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/User Study.png" alt="User Study"
+              style="height: 380px; display: block; margin: 0 auto" />
+            <p class="subtitle has-text-centered" style="margin-top: 20px;">
+              We present a <strong>user study</strong> evaluating the techniques in a compound translation-scaling task.
+            </p>
+          </div>
+
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/ModeSwitchingResult.png" alt="Mode Switching Result"
+              style="max-height: 380px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto" />
+            <p class="subtitle has-text-centered" style="margin-top: 20px;">
+              Among the unimanual techniques, <strong>PTZ-Area</strong> showed the most robust mode-switching
+              performance.
+              While our unimanual techniques did not outperform the bimanual, our purpose is
+              not to beat the bimanual, but to provide a necessary unimanual alternative.
+            </p>
+          </div>
+
+          <div class="item">
+            <!-- Your image here -->
+            <img src="static/images/ScalingErrorResult.png" alt="Scaling Error Result"
+              style="max-height: 380px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto" />
+            <p class="subtitle has-text-centered" style="margin-top: 20px;">
+              <strong>Push-pull</strong> scaling achieved a scaling precision comparable to the bimanual
+              baseline. Our results revealed trade-offs for each technique, leading to our guidelines informing the
+              techniques' suitability for practical use cases.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End image carousel -->
+
+
+
+
+  <!-- Youtube video (commented out) 
+  <section class="hero is-small is-light">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3">Video Presentation</h2>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+
+            <div class="publication-video">
+              <iframe src="https://www.youtube.com/embed/Wb6hJrp4kCM?si=8HqU4WzpFDd0KZxN" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  -->
+  <!-- End youtube video -->
+
+
+
+  <!-- Paper poster -->
+  <!--section class="hero is-small is-light">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title">Poster</h2>
+
+        <iframe src="static/pdfs/sample.pdf" width="100%" height="550">
+        </iframe>
+
+      </div>
+    </div>
+  </section-->
+  <!--End paper poster -->
+
+
+  <!--BibTex citation (commented out) 
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>@ARTICLE{11359085,
+        author={Yang, Soyeong and Yoon, Sang Ho},
+        journal={IEEE Transactions on Visualization and Computer Graphics}, 
+        title={AquaHaptics: Hand-based Multimodal Haptic Interactions for Immersive Virtual Underwater Experience}, 
+        year={2026},
+        volume={},
+        number={},
+        pages={1-17},
+        keywords={Fluids;Haptic interfaces;Hands;Rendering (computer graphics);Drag;Force;Pipelines;Friction;Tactile sensors;Surface resistance;Human-computer interaction;Fluid-haptic Rendering;Human perception;Virtual reality},
+        doi={10.1109/TVCG.2026.3652832}}
+      </code></pre>
+    </div>
+  </section>
+  -->
+  <!--End BibTex citation -->
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                target="_blank">Academic Project Page Template</a> which was adopted from the <a
+                href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              You are free to borrow the source code of this website, we just ask that you link back to this page in the
+              footer. <br> This website is licensed under a <a rel="license"
+                href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+                Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Statcounter tracking code -->
+
+  <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+  <!-- End of Statcounter Code -->
+
+</body>
+
+</html>
